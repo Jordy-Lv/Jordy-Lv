@@ -33,7 +33,7 @@ Desarrollador de Automatización y DBA en SETI S.A.S. Construyo soluciones RPA c
 
 **Arquitectura:** Microservicios · Arquitectura hexagonal · REST · Kafka
 
-**Automatización e IA:** Python · Microsoft Power Automate · n8n · RPA · Desarrollo asistido por IA
+**Automatización e IA:** Python · Microsoft Power Automate · n8n · UiPath · Make · Zapier · Selenium · Playwright · RPA · Claude Code · MCP · Desarrollo asistido por IA
 
 **Datos:** Oracle · SQL Server · MySQL · PostgreSQL · Redis
 

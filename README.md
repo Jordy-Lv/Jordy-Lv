@@ -2,7 +2,7 @@
 
 # Yordy Pardo Pajaro
 
-![SRE · Backend Engineer](https://img.shields.io/badge/SRE%20•%20BACKEND%20ENGINEER-2b2b2b?style=for-the-badge)
+![Backend Developer · AI Engineer · RPA](https://img.shields.io/badge/BACKEND%20DEVELOPER%20•%20AI%20ENGINEER%20•%20RPA-2b2b2b?style=for-the-badge)
 ![Java · Spring Boot](https://img.shields.io/badge/JAVA%20•%20SPRING%20BOOT-007ec6?style=for-the-badge)
 
 [![Email](https://img.shields.io/badge/Email-pardopajaroyordy@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:pardopajaroyordy@gmail.com)
@@ -17,13 +17,13 @@ Cartagena, Bolívar, Colombia
 
 ## Sobre mí
 
-Ingeniero backend y SRE. Desarrollo microservicios en Java y Spring Boot con arquitectura hexagonal, y me encargo de monitorearlos y mantenerlos estables.
+Desarrollador de software orientado al backend con Java, Spring Boot y microservicios. Me interesan la automatización de procesos, la inteligencia artificial aplicada, las arquitecturas orientadas a eventos y el diseño de sistemas escalables y mantenibles.
 
 ---
 
 ## Actualmente
 
-Trabajo como SRE en SETI SAS.
+Desarrollador de Automatización y DBA en SETI S.A.S. Construyo soluciones RPA con Python y Microsoft Power Automate, con desarrollo asistido por IA.
 
 ---
 
@@ -33,16 +33,12 @@ Trabajo como SRE en SETI SAS.
 
 **Arquitectura:** Microservicios · Arquitectura hexagonal · REST · Kafka
 
-**Datos:** PostgreSQL · MySQL · Redis
+**Automatización e IA:** Python · Microsoft Power Automate · RPA · Desarrollo asistido por IA
 
-**Observabilidad:** Grafana · Prometheus · ELK
+**Datos:** Oracle · SQL Server · MySQL · PostgreSQL · Redis
+
+**Observabilidad:** Grafana · OpenTelemetry · Prometheus · ELK
 
 **Cloud y DevOps:** AWS · Docker · Kubernetes · Terraform · GitHub Actions · Git
 
 **Testing:** JUnit 5 · Mockito · Testcontainers
-
----
-
-## Abierto a oportunidades
-
-Roles de SRE y backend con Java y Spring Boot.

@@ -23,7 +23,7 @@ Desarrollador de software orientado al backend con Java, Spring Boot y microserv
 
 ## Actualmente
 
-Desarrollador de Automatización y DBA en SETI S.A.S. Construyo soluciones RPA con Python y Microsoft Power Automate, con desarrollo asistido por IA.
+Desarrollador de Automatización y DBA en SETI S.A.S. Construyo soluciones RPA con Python, Microsoft Power Automate y n8n, con desarrollo asistido por IA.
 
 ---
 
